@@ -5,8 +5,6 @@
   <img width="220" height="220" alt="Lost In Top VR Logo" src="https://github.com/user-attachments/assets/70f5823f-dd60-4dc5-a8cc-dd4c8c87e714" />
 </p>
 
-<h3 align="center">Одна ошибка. Незнакомое место. Найди выход.</h3>
-
 <p align="center">
   <b>Lost In Top</b> — атмосферный хоррор от первого лица, разработанный на Unreal Engine 5 с использованием C++.
 </p>
