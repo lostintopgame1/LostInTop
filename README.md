@@ -1,4 +1,5 @@
-# <img width="288" height="288" alt="Картинка игры" src="https://github.com/user-attachments/assets/92a28b0e-ed46-4942-9145-6afa1b135b4b" />
+# <img width="288" height="288" alt="Картинка игры" src="https://github.com/user-attachments/assets/92a28b0e-ed46-4942-9145-6afa1b135b4b" /> <img width="288" height="288" alt="Logo_VR" src="https://github.com/user-attachments/assets/70f5823f-dd60-4dc5-a8cc-dd4c8c87e714" />
+
 ## **👻  Lost In Top — Demo**
 
 **Lost In Top** — хоррор-игра от первого лица, разработанная на **Unreal Engine 5** с использованием **C++**.
