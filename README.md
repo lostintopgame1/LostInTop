@@ -20,7 +20,6 @@
 
 <p align="center">
   <a href="https://github.com/lostintopgame1/LostInTop/releases"><b>Скачать демоверсию для Windows</b></a>
-  · <a href="#screenshots">Скриншоты</a>
   · <a href="#vr">PC VR</a>
   · <a href="#android">Android</a>
 </p>
