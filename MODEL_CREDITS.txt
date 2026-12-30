@@ -1,0 +1,129 @@
+Lost In Top  ·  Глава 1 «Чужая смена»
+Авторы сторонних 3D-моделей
+
+В игре использованы следующие модели со Sketchfab. Часть из них видна в трейлерах игры.
+По данным проекта, все перечисленные ниже модели распространяются на условиях Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+Модели адаптированы для Lost In Top и экспортированы в формат GLB. Для каждой модели указаны автор, источник и внесённые изменения.
+Лицензия CC BY 4.0 относится к перечисленным моделям. Она не распространяется автоматически на игру, видео или музыку.
+
+1. Table Bell
+   Автор — gla_bot (Sketchfab)
+   https://sketchfab.com/gla_bot
+   https://sketchfab.com/3d-models/table-bell-77f2ea17b4c84fe1a8d2aec02caa9de3
+   Звонок на стойке в приёмной.
+   Изменены масштаб и материалы. Для подсветки сделан отдельный контур.
+
+2. Scattered Papers
+   Автор — aysenaz (Sketchfab)
+   https://sketchfab.com/Aysenazkara
+   https://sketchfab.com/3d-models/scattered-papers-624c7d2a8be94eb4a1cec1b040bc6b6f
+   Бумаги на стойке в приёмной и на столах в лаборатории и на складе 02.
+   Изменены масштаб, поворот и материалы.
+
+3. Modern Bench 1
+   Автор — Elasta Kristya (Sketchfab)
+   https://sketchfab.com/luca3d
+   https://sketchfab.com/3d-models/modern-bench-1-caa4515e36444e4c8c100296463e83c1
+   Скамейки в приёмной и главном зале.
+   Подготовлены варианты разной длины, изменены материалы.
+
+4. Rhyzome Plant
+   Автор — Blizzy (Sketchfab)
+   https://sketchfab.com/jeffbas
+   https://sketchfab.com/3d-models/rhyzome-plant-7191a1b935ac452987866573713e4da5
+   Растения в приёмной и главном зале.
+   Изменены масштаб и материалы.
+
+5. door door metal
+   Автор — ahmagh2e (Sketchfab)
+   https://sketchfab.com/ahmagh2e
+   https://sketchfab.com/3d-models/door-door-metal-b21ec273c1a342568ab9f9ac14291c5b
+   Двустворчатая дверь выхода в приёмной.
+   Удалена исходная коробка. Подогнан размер створок, одна из них отражена зеркально. Изменено остекление и добавлена общая рама.
+
+6. Blue Metal Shelving Unit
+   Автор — jimbogies (Sketchfab)
+   https://sketchfab.com/jimbogies
+   https://sketchfab.com/3d-models/blue-metal-shelving-unit-ef074447ede84a299e0e99141c2524ab
+   Металлические стеллажи на складе.
+   Изменены масштаб и материалы. Подготовлены варианты с коробками и без них.
+
+7. Pedestal
+   Автор — elouisetrewartha (Sketchfab)
+   https://sketchfab.com/etrewartha
+   https://sketchfab.com/3d-models/pedestal-bbc51dca899346b6aa879c19bce82ebe
+   Лаборатория. Тумба под перчаткой. Добавлены отдельные детали стенда.
+   Изменены масштаб, ориентация и материалы. Модель включена в сборку стенда или рабочего места.
+
+8. Personal_computer
+   Автор — alessiaspedicati (Sketchfab)
+   https://sketchfab.com/alessiaspedicati
+   https://sketchfab.com/3d-models/personal-computer-180683837959415689bfe2dc5f01be8f
+   Лаборатория. Компьютеры. Материал экрана заменён на светящийся.
+   Изменены масштаб, ориентация и материалы. Модель включена в сборку стенда или рабочего места.
+
+9. Folding Table
+   Автор — AK STUDIO (Sketchfab)
+   https://sketchfab.com/inven2000
+   https://sketchfab.com/3d-models/folding-table-dba1b4270fee431290c464742f5fd4f5
+   Лаборатория. Рабочие столы.
+   Изменены масштаб, ориентация и материалы. Модель включена в сборку стенда или рабочего места.
+
+10. Office Chair
+   Автор — j.a.m (Sketchfab)
+   https://sketchfab.com/j.a.m
+   https://sketchfab.com/3d-models/office-chair-41973aa1808d4a13b84c24497fc77c63
+   Лаборатория. Офисные кресла.
+   Изменены масштаб, ориентация и материалы. Модель включена в сборку стенда или рабочего места.
+
+11. Modern Metal Windowed Door
+   Автор — TastyShed (https://sketchfab.com/TastyFabs)
+   https://sketchfab.com/3d-models/modern-metal-windowed-door-ea61e20abd1444f3a506da8120e22027
+   Дверь склада 02. Рама отделена от створки, изменены масштаб и материалы. Добавлены полосы и номер.
+
+12. Large Modular Pipes (Painted)
+   Автор — Osian3D (https://sketchfab.com/OsianOHM)
+   https://sketchfab.com/3d-models/large-modular-pipes-painted-d8e73fdc848e40ecb3e8b72f924d7215
+   Трубопровод лаборатории. Выбраны секции, хомуты, фланцы и вентили. Изменены масштаб, материалы и компоновка.
+
+13. Infinity Stones
+   Автор — Lukanos (https://sketchfab.com/Lukanos)
+   https://sketchfab.com/3d-models/infinity-stones-2dac063842334d58bee21d8290c1641e
+   Камни перчатки и находка в кладовой. В этапе 13 используются четыре формы из набора на перчатке и в механизме часов. Скорректированы размеры, ориентация, огранка и свечение.
+
+14. Industrial Robot Arm
+   Автор — cjmitchell (https://sketchfab.com/cjmitchell)
+   https://sketchfab.com/3d-models/industrial-robot-arm-d299488bb47d457d9cd1febdec98d785
+   Цех 01. Изменены масштаб, ориентация и материалы. Детали объединены в статическую модель без исходных анимаций.
+
+15. Stylized conveyor belt machine
+   Автор — shivamyadavrk (https://sketchfab.com/shivamyadavrk)
+   https://sketchfab.com/3d-models/stylized-conveyor-belt-machine-08938bb836f5461c87d2733a3937279b
+   Цех 01. Изменены масштаб, ориентация и материалы. Детали объединены в статическую модель без исходных анимаций.
+
+16. Electrical Distribution Cabinet
+   Автор — Arsen Ismailov (https://sketchfab.com/fdgasd7)
+   https://sketchfab.com/3d-models/electrical-distribution-cabinet-5dd2ce8a5baf4efca7179ed821084a21
+   Электрощитовая. Изменены масштаб, ориентация, материалы и размер текстур. Геометрия собрана для интерьера.
+
+17. Modular Industrial Electrical Switchboard
+   Автор — readmftah517 (https://sketchfab.com/readmftah517)
+   https://sketchfab.com/3d-models/modular-industrial-electrical-switchboard-31b3fa1beafd42a6ba73a83631bc38de
+   Электрощитовая. Изменены масштаб, ориентация, материалы и размер текстур. Геометрия собрана для интерьера.
+
+18. Emergency Light
+   Автор — re1monsen (https://sketchfab.com/re1monsen)
+   https://sketchfab.com/3d-models/emergency-light-4324a9252b70446dbf37b80bfb43ee32
+   Электрощитовая. Изменены масштаб, ориентация, материалы и размер текстур. Геометрия собрана для интерьера.
+
+19. Double Door
+   Автор — adventurer (https://sketchfab.com/ahmagh2e)
+   https://sketchfab.com/3d-models/double-door-1e11be3174194c9f912b7a5998533c24
+   Двойная дверь на дальней стороне шахты. Адаптированы размер и материалы.
+
+20. Low Poly Fire Exit
+   Автор — Ayd3n91 (https://sketchfab.com/Ayd3n91)
+   https://sketchfab.com/3d-models/low-poly-fire-exit-083f39278c9e42e18047fbdd67164e81
+   Дверь в правой стене перед шахтой. Изменены масштаб и материалы, выделена подвижная створка с нажимной штангой.
