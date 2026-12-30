@@ -44,13 +44,10 @@
 
 ## 📸 Скриншоты
 
-<p align="center">
-  <a href="https://github.com/user-attachments/assets/390a913b-d265-4aad-95bc-2c5b63b7d3cd"><img width="49%" alt="Lost In Top — игровой кадр 1" src="https://github.com/user-attachments/assets/390a913b-d265-4aad-95bc-2c5b63b7d3cd" /></a>
-  <a href="https://github.com/user-attachments/assets/71b1688b-05e4-47ff-9c1b-c904c440cb83"><img width="49%" alt="Lost In Top — игровой кадр 2" src="https://github.com/user-attachments/assets/71b1688b-05e4-47ff-9c1b-c904c440cb83" /></a>
-  <br />
-  <a href="https://github.com/user-attachments/assets/594c6f8f-2b53-4c5b-8e01-29b68375465a"><img width="49%" alt="Lost In Top — игровой кадр 3" src="https://github.com/user-attachments/assets/594c6f8f-2b53-4c5b-8e01-29b68375465a" /></a>
-  <a href="https://github.com/user-attachments/assets/9df5f9f4-9abf-4700-aee0-21203873f49f"><img width="49%" alt="Lost In Top — игровой кадр 4" src="https://github.com/user-attachments/assets/9df5f9f4-9abf-4700-aee0-21203873f49f" /></a>
-</p>
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2c062284-65b4-4916-a886-e86e997be3dd" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/ddfad854-207b-4883-8847-345abbdf5c4a" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/477c81ce-4600-4484-a531-58cbb759bf64" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/000f4c54-72f1-4ba8-8d01-786ad5d52c93" />
 
 Нажми на любой кадр, чтобы открыть его в полном размере.
 
@@ -108,6 +105,8 @@ Unreal Engine устанавливать отдельно не нужно.
 ## 📱 Lost In Top для Android™
 
 **Готова первая тестовая сборка в формате APK.** В мобильной версии можно осматриваться, открывать двери, читать записки и набирать коды прямо на экране. Для первых проверок выбран Samsung Galaxy Z Fold4.
+
+<img width="1280" height="1066" alt="image" src="https://github.com/user-attachments/assets/81938818-33ac-4764-86c2-2409a2b4f7b5" />
 
 ### Сенсорное управление
 
